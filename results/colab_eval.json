@@ -1,0 +1,81 @@
+{
+  "KAIST Dual-KD": {
+    "MVTec AD": {
+      "bottle": {
+        "image_auroc": 99.29,
+        "pixel_auroc": 95.64,
+        "au_pro": 80.8,
+        "pap": 60.9,
+        "dsc": 60.17,
+        "seg_f1": 60.17,
+        "throughput": 31.1
+      },
+      "cable": {
+        "image_auroc": 84.22,
+        "pixel_auroc": 85.37,
+        "au_pro": 55.54,
+        "pap": 24.73,
+        "dsc": 32.33,
+        "seg_f1": 32.33,
+        "throughput": 31.6
+      }
+    }
+  },
+  "GCAFlow": {
+    "MVTec AD": {
+      "bottle": {
+        "image_auroc": 97.46,
+        "pixel_auroc": 41.47,
+        "au_pro": 9.14,
+        "pap": 4.61,
+        "dsc": 11.6,
+        "seg_f1": 11.6,
+        "throughput": 48.6
+      },
+      "cable": {
+        "image_auroc": 78.28,
+        "pixel_auroc": 58.58,
+        "au_pro": 9.18,
+        "pap": 3.94,
+        "dsc": 13.04,
+        "seg_f1": 13.04,
+        "throughput": 52.0
+      }
+    }
+  },
+  "UniAS": {
+    "MVTec AD": {
+      "bottle": {
+        "image_auroc": 78.02,
+        "pixel_auroc": 81.34,
+        "au_pro": 52.87,
+        "pap": 26.08,
+        "dsc": 29.63,
+        "seg_f1": 29.63,
+        "throughput": 79.7
+      },
+      "cable": {
+        "image_auroc": 61.08,
+        "pixel_auroc": 70.9,
+        "au_pro": 40.99,
+        "pap": 7.64,
+        "dsc": 14.76,
+        "seg_f1": 14.76,
+        "throughput": 81.9
+      }
+    }
+  },
+  "KAIST+pAP (C1)": {
+    "MVTec AD": {
+      "bottle": {
+        "image_auroc": 99.68,
+        "pixel_auroc": 96.56,
+        "au_pro": 86.33,
+        "pap": 63.13,
+        "dsc": 62.04,
+        "seg_f1": 62.04,
+        "throughput": 24.4
+      }
+    }
+  }
+}

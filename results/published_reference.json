@@ -1,0 +1,24 @@
+{
+  "_note": "Published paper figures for methods whose saved checkpoints are NOT faithfully reproducible from disk (save_trainable dropped BatchNorm buffers). These are reference values transcribed from the papers' result tables, NOT locally reproduced. Verified against the PDFs on 2026-06-10.",
+  "GCAFlow": {
+    "source": "GCAFlow, Sensors 2025, 25, 3205 (doi:10.3390/s25103205)",
+    "reproducible_from_ckpt": false,
+    "reason": "ckpt_final.pt saved only requires_grad params; flow normalization buffers (running stats) were not persisted, so the flow cannot be reloaded faithfully.",
+    "protocol": "one-class per-category, 100 epochs (10 for BTAD), batch 16, RTX 4090; reports image-level and pixel-level AUROC ONLY (no pAP / AU-PRO / DSC anywhere in the paper)",
+    "published": {
+      "MVTec AD": {"image_auroc": 99.7, "pixel_auroc": 98.4},
+      "VisA":     {"image_auroc": 98.2, "pixel_auroc": 99.0},
+      "BTAD":     {"image_auroc": 97.3, "pixel_auroc": 98.0}
+    }
+  },
+  "UniAS": {
+    "source": "UniAS, WACV 2025 (arXiv:2501.12295), Tables 1-3",
+    "reproducible_from_ckpt": false,
+    "reason": "ckpt_final.pt saved only requires_grad params; CNN BatchNorm running stats were not persisted, so the model degrades on reload.",
+    "protocol": "One-for-All (single model jointly trained on all categories), EfficientNet backbone, 224x224, 1000 epochs, RTX 3090; evaluated on MVTec AD and VisA ONLY (no BTAD); image AUROC relegated to supplementary",
+    "published": {
+      "MVTec AD": {"pixel_auroc": 98.22, "pap": 65.12, "dsc": 59.33},
+      "VisA":     {"pixel_auroc": 97.80, "pap": 40.06, "dsc": 32.50}
+    }
+  }
+}

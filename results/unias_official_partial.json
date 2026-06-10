@@ -1,0 +1,54 @@
+{
+  "UniAS-Official|MVTec AD|bottle": {
+    "method": "UniAS-Official",
+    "dataset": "MVTec AD",
+    "category": "bottle",
+    "image_auroc": 100.0,
+    "pixel_auroc": 99.00016990742226,
+    "au_pro": 0.6395727984045615,
+    "pap": 84.40280931495732,
+    "dsc": 71.60028744300804,
+    "seg_f1": 71.60028744300804,
+    "throughput": 31.677760701021832,
+    "per_category": {}
+  },
+  "UniAS-Official|MVTec AD|cable": {
+    "method": "UniAS-Official",
+    "dataset": "MVTec AD",
+    "category": "cable",
+    "image_auroc": 96.12068965517241,
+    "pixel_auroc": 98.35433975019721,
+    "au_pro": 7.003654808218202,
+    "pap": 73.38787918557574,
+    "dsc": 69.17579739323938,
+    "seg_f1": 69.17579739323938,
+    "throughput": 32.20320228886135,
+    "per_category": {}
+  },
+  "UniAS-Official|MVTec AD|capsule": {
+    "method": "UniAS-Official",
+    "dataset": "MVTec AD",
+    "category": "capsule",
+    "image_auroc": 83.24690865576386,
+    "pixel_auroc": 97.4012485388911,
+    "au_pro": 0.10459465805777869,
+    "pap": 46.78597063529547,
+    "dsc": 44.19651595224114,
+    "seg_f1": 44.19651595224114,
+    "throughput": 31.983183006980163,
+    "per_category": {}
+  },
+  "UniAS-Official|MVTec AD|carpet": {
+    "method": "UniAS-Official",
+    "dataset": "MVTec AD",
+    "category": "carpet",
+    "image_auroc": 74.67897271268058,
+    "pixel_auroc": 92.2155998938296,
+    "au_pro": 40.265603130057464,
+    "pap": 40.678566170025576,
+    "dsc": 45.78366058906031,
+    "seg_f1": 45.78366058906031,
+    "throughput": 32.06494441025607,
+    "per_category": {}
+  }
+}

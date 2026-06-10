@@ -1,0 +1,1670 @@
+{
+  "KAIST Dual-KD": {
+    "MVTec AD": {
+      "bottle": {
+        "image_auroc": 99.6,
+        "pixel_auroc": 96.62,
+        "au_pro": 82.89,
+        "pap": 64.07,
+        "dsc": 62.6,
+        "seg_f1": 62.6,
+        "throughput": 24.6
+      },
+      "cable": {
+        "image_auroc": 81.07,
+        "pixel_auroc": 84.53,
+        "au_pro": 63.47,
+        "pap": 25.58,
+        "dsc": 29.65,
+        "seg_f1": 29.65,
+        "throughput": 24.7
+      },
+      "capsule": {
+        "image_auroc": 85.52,
+        "pixel_auroc": 81.96,
+        "au_pro": 36.57,
+        "pap": 3.12,
+        "dsc": 6.5,
+        "seg_f1": 6.5,
+        "throughput": 24.6
+      },
+      "carpet": {
+        "image_auroc": 99.28,
+        "pixel_auroc": 99.37,
+        "au_pro": 92.78,
+        "pap": 64.35,
+        "dsc": 66.44,
+        "seg_f1": 66.44,
+        "throughput": 24.3
+      },
+      "grid": {
+        "image_auroc": 86.47,
+        "pixel_auroc": 98.29,
+        "au_pro": 93.6,
+        "pap": 28.11,
+        "dsc": 32.68,
+        "seg_f1": 32.68,
+        "throughput": 24.2
+      },
+      "hazelnut": {
+        "image_auroc": 85.61,
+        "pixel_auroc": 95.09,
+        "au_pro": 81.59,
+        "pap": 29.65,
+        "dsc": 36.64,
+        "seg_f1": 36.64,
+        "throughput": 24.6
+      },
+      "leather": {
+        "image_auroc": 99.49,
+        "pixel_auroc": 97.77,
+        "au_pro": 90.5,
+        "pap": 26.04,
+        "dsc": 34.57,
+        "seg_f1": 34.57,
+        "throughput": 24.7
+      },
+      "metal_nut": {
+        "image_auroc": 78.54,
+        "pixel_auroc": 86.8,
+        "au_pro": 64.12,
+        "pap": 44.26,
+        "dsc": 46.65,
+        "seg_f1": 46.65,
+        "throughput": 24.8
+      },
+      "pill": {
+        "image_auroc": 74.6,
+        "pixel_auroc": 81.81,
+        "au_pro": 55.34,
+        "pap": 19.65,
+        "dsc": 25.82,
+        "seg_f1": 25.82,
+        "throughput": 25.1
+      },
+      "screw": {
+        "image_auroc": 58.84,
+        "pixel_auroc": 95.17,
+        "au_pro": 80.84,
+        "pap": 5.73,
+        "dsc": 10.82,
+        "seg_f1": 10.82,
+        "throughput": 25.2
+      },
+      "tile": {
+        "image_auroc": 99.53,
+        "pixel_auroc": 96.4,
+        "au_pro": 82.91,
+        "pap": 67.27,
+        "dsc": 65.46,
+        "seg_f1": 65.46,
+        "throughput": 24.7
+      },
+      "toothbrush": {
+        "image_auroc": 91.39,
+        "pixel_auroc": 96.2,
+        "au_pro": 73.81,
+        "pap": 33.49,
+        "dsc": 40.37,
+        "seg_f1": 40.37,
+        "throughput": 21.7
+      },
+      "transistor": {
+        "image_auroc": 84.5,
+        "pixel_auroc": 78.44,
+        "au_pro": 53.09,
+        "pap": 22.56,
+        "dsc": 30.33,
+        "seg_f1": 30.33,
+        "throughput": 24.1
+      },
+      "wood": {
+        "image_auroc": 89.65,
+        "pixel_auroc": 93.0,
+        "au_pro": 88.92,
+        "pap": 51.33,
+        "dsc": 57.64,
+        "seg_f1": 57.64,
+        "throughput": 23.6
+      },
+      "zipper": {
+        "image_auroc": 99.34,
+        "pixel_auroc": 84.28,
+        "au_pro": 51.3,
+        "pap": 7.79,
+        "dsc": 12.94,
+        "seg_f1": 12.94,
+        "throughput": 25.2
+      }
+    },
+    "VisA": {
+      "candle": {
+        "image_auroc": 84.61,
+        "pixel_auroc": 92.35,
+        "au_pro": 57.75,
+        "pap": 7.32,
+        "dsc": 15.03,
+        "seg_f1": 15.03,
+        "throughput": 25.3
+      },
+      "capsules": {
+        "image_auroc": 85.65,
+        "pixel_auroc": 73.26,
+        "au_pro": 36.43,
+        "pap": 2.84,
+        "dsc": 9.51,
+        "seg_f1": 9.51,
+        "throughput": 25.3
+      },
+      "cashew": {
+        "image_auroc": 86.4,
+        "pixel_auroc": 94.9,
+        "au_pro": 82.54,
+        "pap": 19.84,
+        "dsc": 25.95,
+        "seg_f1": 25.95,
+        "throughput": 25.3
+      },
+      "chewinggum": {
+        "image_auroc": 94.8,
+        "pixel_auroc": 98.02,
+        "au_pro": 83.81,
+        "pap": 26.62,
+        "dsc": 34.9,
+        "seg_f1": 34.9,
+        "throughput": 24.6
+      },
+      "fryum": {
+        "image_auroc": 87.52,
+        "pixel_auroc": 89.95,
+        "au_pro": 62.61,
+        "pap": 16.56,
+        "dsc": 25.4,
+        "seg_f1": 25.4,
+        "throughput": 25.2
+      },
+      "macaroni1": {
+        "image_auroc": 71.41,
+        "pixel_auroc": 83.64,
+        "au_pro": 53.59,
+        "pap": 0.24,
+        "dsc": 1.45,
+        "seg_f1": 1.45,
+        "throughput": 25.3
+      },
+      "macaroni2": {
+        "image_auroc": 54.29,
+        "pixel_auroc": 73.99,
+        "au_pro": 29.46,
+        "pap": 0.5,
+        "dsc": 3.36,
+        "seg_f1": 3.36,
+        "throughput": 25.5
+      },
+      "pcb1": {
+        "image_auroc": 94.45,
+        "pixel_auroc": 82.74,
+        "au_pro": 66.69,
+        "pap": 4.16,
+        "dsc": 9.99,
+        "seg_f1": 9.99,
+        "throughput": 25.1
+      },
+      "pcb2": {
+        "image_auroc": 78.98,
+        "pixel_auroc": 91.2,
+        "au_pro": 63.27,
+        "pap": 5.22,
+        "dsc": 13.93,
+        "seg_f1": 13.93,
+        "throughput": 25.4
+      },
+      "pcb3": {
+        "image_auroc": 78.02,
+        "pixel_auroc": 87.48,
+        "au_pro": 55.96,
+        "pap": 2.7,
+        "dsc": 7.81,
+        "seg_f1": 7.81,
+        "throughput": 25.2
+      },
+      "pcb4": {
+        "image_auroc": 86.25,
+        "pixel_auroc": 93.81,
+        "au_pro": 69.71,
+        "pap": 10.58,
+        "dsc": 18.26,
+        "seg_f1": 18.26,
+        "throughput": 25.5
+      },
+      "pipe_fryum": {
+        "image_auroc": 82.06,
+        "pixel_auroc": 96.44,
+        "au_pro": 87.47,
+        "pap": 36.26,
+        "dsc": 41.33,
+        "seg_f1": 41.33,
+        "throughput": 25.1
+      }
+    },
+    "BTAD": {
+      "01": {
+        "image_auroc": 93.78,
+        "pixel_auroc": 87.31,
+        "au_pro": 53.12,
+        "pap": 44.6,
+        "dsc": 52.59,
+        "seg_f1": 52.59,
+        "throughput": 22.8
+      },
+      "02": {
+        "image_auroc": 85.88,
+        "pixel_auroc": 96.51,
+        "au_pro": 65.89,
+        "pap": 57.91,
+        "dsc": 60.77,
+        "seg_f1": 60.77,
+        "throughput": 25.4
+      },
+      "03": {
+        "image_auroc": 97.68,
+        "pixel_auroc": 93.05,
+        "au_pro": 73.83,
+        "pap": 20.32,
+        "dsc": 30.51,
+        "seg_f1": 30.51,
+        "throughput": 25.8
+      }
+    }
+  },
+  "GCAFlow": {
+    "MVTec AD": {
+      "bottle": {
+        "image_auroc": 96.07,
+        "pixel_auroc": 51.65,
+        "au_pro": 10.25,
+        "pap": 5.67,
+        "dsc": 13.92,
+        "seg_f1": 13.92,
+        "throughput": 52.9
+      },
+      "cable": {
+        "image_auroc": 75.69,
+        "pixel_auroc": 54.55,
+        "au_pro": 13.01,
+        "pap": 3.36,
+        "dsc": 10.23,
+        "seg_f1": 10.23,
+        "throughput": 60.0
+      },
+      "capsule": {
+        "image_auroc": 74.47,
+        "pixel_auroc": 28.93,
+        "au_pro": 1.87,
+        "pap": 0.58,
+        "dsc": 1.81,
+        "seg_f1": 1.81,
+        "throughput": 58.3
+      },
+      "carpet": {
+        "image_auroc": 93.54,
+        "pixel_auroc": 54.26,
+        "au_pro": 15.43,
+        "pap": 1.65,
+        "dsc": 3.73,
+        "seg_f1": 3.73,
+        "throughput": 56.2
+      },
+      "grid": {
+        "image_auroc": 81.12,
+        "pixel_auroc": 37.19,
+        "au_pro": 15.18,
+        "pap": 0.69,
+        "dsc": 4.13,
+        "seg_f1": 4.13,
+        "throughput": 56.0
+      },
+      "hazelnut": {
+        "image_auroc": 89.36,
+        "pixel_auroc": 41.36,
+        "au_pro": 19.67,
+        "pap": 1.71,
+        "dsc": 4.56,
+        "seg_f1": 4.56,
+        "throughput": 56.0
+      },
+      "leather": {
+        "image_auroc": 87.33,
+        "pixel_auroc": 52.43,
+        "au_pro": 8.42,
+        "pap": 0.64,
+        "dsc": 1.8,
+        "seg_f1": 1.8,
+        "throughput": 58.0
+      },
+      "metal_nut": {
+        "image_auroc": 76.54,
+        "pixel_auroc": 76.38,
+        "au_pro": 10.94,
+        "pap": 26.51,
+        "dsc": 49.36,
+        "seg_f1": 49.36,
+        "throughput": 62.1
+      },
+      "pill": {
+        "image_auroc": 64.92,
+        "pixel_auroc": 59.31,
+        "au_pro": 5.31,
+        "pap": 4.05,
+        "dsc": 11.77,
+        "seg_f1": 11.77,
+        "throughput": 64.0
+      },
+      "screw": {
+        "image_auroc": 59.34,
+        "pixel_auroc": 27.93,
+        "au_pro": 2.03,
+        "pap": 0.15,
+        "dsc": 0.5,
+        "seg_f1": 0.5,
+        "throughput": 65.7
+      },
+      "tile": {
+        "image_auroc": 81.4,
+        "pixel_auroc": 40.7,
+        "au_pro": 4.81,
+        "pap": 5.97,
+        "dsc": 13.15,
+        "seg_f1": 13.15,
+        "throughput": 59.0
+      },
+      "toothbrush": {
+        "image_auroc": 74.44,
+        "pixel_auroc": 32.67,
+        "au_pro": 1.03,
+        "pap": 1.05,
+        "dsc": 3.14,
+        "seg_f1": 3.14,
+        "throughput": 38.6
+      },
+      "transistor": {
+        "image_auroc": 83.46,
+        "pixel_auroc": 80.43,
+        "au_pro": 20.45,
+        "pap": 15.63,
+        "dsc": 32.65,
+        "seg_f1": 32.65,
+        "throughput": 53.1
+      },
+      "wood": {
+        "image_auroc": 42.89,
+        "pixel_auroc": 36.14,
+        "au_pro": 9.24,
+        "pap": 3.03,
+        "dsc": 8.4,
+        "seg_f1": 8.4,
+        "throughput": 50.2
+      },
+      "zipper": {
+        "image_auroc": 93.43,
+        "pixel_auroc": 45.44,
+        "au_pro": 15.69,
+        "pap": 1.91,
+        "dsc": 4.87,
+        "seg_f1": 4.87,
+        "throughput": 64.2
+      }
+    },
+    "VisA": {
+      "candle": {
+        "image_auroc": 88.4,
+        "pixel_auroc": 44.48,
+        "au_pro": 7.42,
+        "pap": 0.12,
+        "dsc": 0.3,
+        "seg_f1": 0.3,
+        "throughput": 68.0
+      },
+      "capsules": {
+        "image_auroc": 92.47,
+        "pixel_auroc": 66.06,
+        "au_pro": 15.54,
+        "pap": 0.56,
+        "dsc": 1.59,
+        "seg_f1": 1.59,
+        "throughput": 65.9
+      },
+      "cashew": {
+        "image_auroc": 96.54,
+        "pixel_auroc": 68.91,
+        "au_pro": 3.47,
+        "pap": 1.73,
+        "dsc": 3.97,
+        "seg_f1": 3.97,
+        "throughput": 64.8
+      },
+      "chewinggum": {
+        "image_auroc": 96.64,
+        "pixel_auroc": 36.87,
+        "au_pro": 11.55,
+        "pap": 0.4,
+        "dsc": 1.22,
+        "seg_f1": 1.22,
+        "throughput": 65.3
+      },
+      "fryum": {
+        "image_auroc": 93.16,
+        "pixel_auroc": 79.26,
+        "au_pro": 7.88,
+        "pap": 4.97,
+        "dsc": 12.97,
+        "seg_f1": 12.97,
+        "throughput": 65.0
+      },
+      "macaroni1": {
+        "image_auroc": 74.28,
+        "pixel_auroc": 49.96,
+        "au_pro": 4.59,
+        "pap": 0.03,
+        "dsc": 0.08,
+        "seg_f1": 0.08,
+        "throughput": 68.0
+      },
+      "macaroni2": {
+        "image_auroc": 63.86,
+        "pixel_auroc": 39.15,
+        "au_pro": 7.51,
+        "pap": 0.02,
+        "dsc": 0.06,
+        "seg_f1": 0.06,
+        "throughput": 68.1
+      },
+      "pcb1": {
+        "image_auroc": 89.08,
+        "pixel_auroc": 81.05,
+        "au_pro": 11.49,
+        "pap": 1.92,
+        "dsc": 6.72,
+        "seg_f1": 6.72,
+        "throughput": 67.8
+      },
+      "pcb2": {
+        "image_auroc": 94.41,
+        "pixel_auroc": 55.46,
+        "au_pro": 16.29,
+        "pap": 0.22,
+        "dsc": 0.5,
+        "seg_f1": 0.5,
+        "throughput": 67.9
+      },
+      "pcb3": {
+        "image_auroc": 66.8,
+        "pixel_auroc": 47.87,
+        "au_pro": 9.69,
+        "pap": 0.37,
+        "dsc": 1.87,
+        "seg_f1": 1.87,
+        "throughput": 67.8
+      },
+      "pcb4": {
+        "image_auroc": 79.77,
+        "pixel_auroc": 39.55,
+        "au_pro": 10.5,
+        "pap": 0.57,
+        "dsc": 2.61,
+        "seg_f1": 2.61,
+        "throughput": 67.4
+      },
+      "pipe_fryum": {
+        "image_auroc": 81.98,
+        "pixel_auroc": 87.31,
+        "au_pro": 5.83,
+        "pap": 6.71,
+        "dsc": 20.47,
+        "seg_f1": 20.47,
+        "throughput": 65.7
+      }
+    },
+    "BTAD": {
+      "01": {
+        "image_auroc": 99.32,
+        "pixel_auroc": 44.66,
+        "au_pro": 14.35,
+        "pap": 2.71,
+        "dsc": 7.68,
+        "seg_f1": 7.68,
+        "throughput": 45.1
+      },
+      "02": {
+        "image_auroc": 89.32,
+        "pixel_auroc": 68.24,
+        "au_pro": 14.84,
+        "pap": 7.61,
+        "dsc": 18.11,
+        "seg_f1": 18.11,
+        "throughput": 69.6
+      },
+      "03": {
+        "image_auroc": 97.05,
+        "pixel_auroc": 76.46,
+        "au_pro": 42.36,
+        "pap": 0.67,
+        "dsc": 3.1,
+        "seg_f1": 3.1,
+        "throughput": 73.1
+      }
+    }
+  },
+  "UniAS": {
+    "MVTec AD": {
+      "bottle": {
+        "image_auroc": 37.78,
+        "pixel_auroc": 89.03,
+        "au_pro": 74.53,
+        "pap": 42.04,
+        "dsc": 46.07,
+        "seg_f1": 46.07,
+        "throughput": 100.4
+      },
+      "cable": {
+        "image_auroc": 56.9,
+        "pixel_auroc": 89.95,
+        "au_pro": 26.91,
+        "pap": 47.57,
+        "dsc": 48.57,
+        "seg_f1": 48.57,
+        "throughput": 79.6
+      },
+      "capsule": {
+        "image_auroc": 40.33,
+        "pixel_auroc": 84.26,
+        "au_pro": 60.3,
+        "pap": 3.41,
+        "dsc": 6.46,
+        "seg_f1": 6.46,
+        "throughput": 75.2
+      },
+      "carpet": {
+        "image_auroc": 56.74,
+        "pixel_auroc": 87.19,
+        "au_pro": 42.61,
+        "pap": 23.02,
+        "dsc": 23.3,
+        "seg_f1": 23.3,
+        "throughput": 74.3
+      },
+      "grid": {
+        "image_auroc": 45.45,
+        "pixel_auroc": 68.62,
+        "au_pro": 24.91,
+        "pap": 1.08,
+        "dsc": 2.58,
+        "seg_f1": 2.58,
+        "throughput": 99.9
+      },
+      "hazelnut": {
+        "image_auroc": 48.11,
+        "pixel_auroc": 96.86,
+        "au_pro": 77.81,
+        "pap": 47.49,
+        "dsc": 55.19,
+        "seg_f1": 55.19,
+        "throughput": 76.7
+      },
+      "leather": {
+        "image_auroc": 75.88,
+        "pixel_auroc": 97.37,
+        "au_pro": 67.7,
+        "pap": 34.63,
+        "dsc": 41.54,
+        "seg_f1": 41.54,
+        "throughput": 82.5
+      },
+      "metal_nut": {
+        "image_auroc": 49.9,
+        "pixel_auroc": 94.92,
+        "au_pro": 56.83,
+        "pap": 77.93,
+        "dsc": 69.15,
+        "seg_f1": 69.15,
+        "throughput": 115.4
+      },
+      "pill": {
+        "image_auroc": 46.84,
+        "pixel_auroc": 89.02,
+        "au_pro": 58.91,
+        "pap": 23.65,
+        "dsc": 34.67,
+        "seg_f1": 34.67,
+        "throughput": 119.9
+      },
+      "screw": {
+        "image_auroc": 61.82,
+        "pixel_auroc": 93.31,
+        "au_pro": 74.12,
+        "pap": 2.38,
+        "dsc": 5.64,
+        "seg_f1": 5.64,
+        "throughput": 123.8
+      },
+      "tile": {
+        "image_auroc": 60.82,
+        "pixel_auroc": 89.37,
+        "au_pro": 51.25,
+        "pap": 53.89,
+        "dsc": 50.42,
+        "seg_f1": 50.42,
+        "throughput": 96.5
+      },
+      "toothbrush": {
+        "image_auroc": 43.06,
+        "pixel_auroc": 95.4,
+        "au_pro": 70.31,
+        "pap": 23.98,
+        "dsc": 35.23,
+        "seg_f1": 35.23,
+        "throughput": 55.2
+      },
+      "transistor": {
+        "image_auroc": 52.92,
+        "pixel_auroc": 71.82,
+        "au_pro": 32.9,
+        "pap": 11.1,
+        "dsc": 17.33,
+        "seg_f1": 17.33,
+        "throughput": 71.0
+      },
+      "wood": {
+        "image_auroc": 63.6,
+        "pixel_auroc": 89.37,
+        "au_pro": 76.69,
+        "pap": 40.65,
+        "dsc": 41.02,
+        "seg_f1": 41.02,
+        "throughput": 68.5
+      },
+      "zipper": {
+        "image_auroc": 41.89,
+        "pixel_auroc": 83.04,
+        "au_pro": 44.36,
+        "pap": 6.4,
+        "dsc": 11.87,
+        "seg_f1": 11.87,
+        "throughput": 120.9
+      }
+    },
+    "VisA": {
+      "candle": {
+        "image_auroc": 62.5,
+        "pixel_auroc": 71.22,
+        "au_pro": 40.7,
+        "pap": 0.48,
+        "dsc": 3.21,
+        "seg_f1": 3.21,
+        "throughput": 128.7
+      },
+      "capsules": {
+        "image_auroc": 52.72,
+        "pixel_auroc": 61.83,
+        "au_pro": 19.09,
+        "pap": 0.49,
+        "dsc": 1.17,
+        "seg_f1": 1.17,
+        "throughput": 121.7
+      },
+      "cashew": {
+        "image_auroc": 58.0,
+        "pixel_auroc": 87.68,
+        "au_pro": 39.37,
+        "pap": 8.56,
+        "dsc": 17.26,
+        "seg_f1": 17.26,
+        "throughput": 121.3
+      },
+      "chewinggum": {
+        "image_auroc": 53.34,
+        "pixel_auroc": 86.53,
+        "au_pro": 20.61,
+        "pap": 3.0,
+        "dsc": 6.59,
+        "seg_f1": 6.59,
+        "throughput": 120.9
+      },
+      "fryum": {
+        "image_auroc": 73.76,
+        "pixel_auroc": 89.07,
+        "au_pro": 40.87,
+        "pap": 12.41,
+        "dsc": 22.31,
+        "seg_f1": 22.31,
+        "throughput": 120.9
+      },
+      "macaroni1": {
+        "image_auroc": 42.19,
+        "pixel_auroc": 77.36,
+        "au_pro": 23.83,
+        "pap": 0.09,
+        "dsc": 0.2,
+        "seg_f1": 0.2,
+        "throughput": 128.6
+      },
+      "macaroni2": {
+        "image_auroc": 59.19,
+        "pixel_auroc": 68.58,
+        "au_pro": 22.03,
+        "pap": 0.05,
+        "dsc": 0.13,
+        "seg_f1": 0.13,
+        "throughput": 129.5
+      },
+      "pcb1": {
+        "image_auroc": 61.39,
+        "pixel_auroc": 94.96,
+        "au_pro": 50.12,
+        "pap": 37.18,
+        "dsc": 42.49,
+        "seg_f1": 42.49,
+        "throughput": 128.6
+      },
+      "pcb2": {
+        "image_auroc": 66.18,
+        "pixel_auroc": 85.12,
+        "au_pro": 48.29,
+        "pap": 0.94,
+        "dsc": 2.58,
+        "seg_f1": 2.58,
+        "throughput": 128.7
+      },
+      "pcb3": {
+        "image_auroc": 53.98,
+        "pixel_auroc": 87.59,
+        "au_pro": 45.75,
+        "pap": 1.33,
+        "dsc": 3.54,
+        "seg_f1": 3.54,
+        "throughput": 128.4
+      },
+      "pcb4": {
+        "image_auroc": 59.87,
+        "pixel_auroc": 85.2,
+        "au_pro": 37.59,
+        "pap": 4.97,
+        "dsc": 13.33,
+        "seg_f1": 13.33,
+        "throughput": 129.5
+      },
+      "pipe_fryum": {
+        "image_auroc": 49.62,
+        "pixel_auroc": 92.84,
+        "au_pro": 51.63,
+        "pap": 11.65,
+        "dsc": 20.5,
+        "seg_f1": 20.5,
+        "throughput": 120.7
+      }
+    },
+    "BTAD": {
+      "01": {
+        "image_auroc": 79.69,
+        "pixel_auroc": 91.2,
+        "au_pro": 58.94,
+        "pap": 22.24,
+        "dsc": 31.75,
+        "seg_f1": 31.75,
+        "throughput": 59.6
+      },
+      "02": {
+        "image_auroc": 46.67,
+        "pixel_auroc": 92.15,
+        "au_pro": 44.75,
+        "pap": 37.04,
+        "dsc": 46.42,
+        "seg_f1": 46.42,
+        "throughput": 133.8
+      },
+      "03": {
+        "image_auroc": 71.16,
+        "pixel_auroc": 88.43,
+        "au_pro": 49.41,
+        "pap": 1.71,
+        "dsc": 4.16,
+        "seg_f1": 4.16,
+        "throughput": 145.4
+      }
+    }
+  },
+  "PA-CLIP": {
+    "MVTec AD": {
+      "bottle": {
+        "image_auroc": 37.86,
+        "pixel_auroc": 38.64,
+        "au_pro": 3.48,
+        "pap": 4.25,
+        "dsc": 10.94,
+        "seg_f1": 10.94,
+        "throughput": 14.4
+      },
+      "cable": {
+        "image_auroc": 39.09,
+        "pixel_auroc": 51.48,
+        "au_pro": 5.14,
+        "pap": 2.68,
+        "dsc": 6.39,
+        "seg_f1": 6.39,
+        "throughput": 14.4
+      },
+      "capsule": {
+        "image_auroc": 56.28,
+        "pixel_auroc": 77.71,
+        "au_pro": 47.64,
+        "pap": 3.01,
+        "dsc": 7.27,
+        "seg_f1": 7.27,
+        "throughput": 14.3
+      },
+      "carpet": {
+        "image_auroc": 39.69,
+        "pixel_auroc": 57.82,
+        "au_pro": 6.73,
+        "pap": 1.71,
+        "dsc": 4.69,
+        "seg_f1": 4.69,
+        "throughput": 14.2
+      },
+      "grid": {
+        "image_auroc": 49.62,
+        "pixel_auroc": 51.88,
+        "au_pro": 9.09,
+        "pap": 0.66,
+        "dsc": 1.63,
+        "seg_f1": 1.63,
+        "throughput": 14.4
+      },
+      "hazelnut": {
+        "image_auroc": 68.79,
+        "pixel_auroc": 57.6,
+        "au_pro": 6.28,
+        "pap": 2.29,
+        "dsc": 5.44,
+        "seg_f1": 5.44,
+        "throughput": 14.3
+      },
+      "leather": {
+        "image_auroc": 79.21,
+        "pixel_auroc": 49.53,
+        "au_pro": 6.01,
+        "pap": 0.58,
+        "dsc": 1.42,
+        "seg_f1": 1.42,
+        "throughput": 14.4
+      },
+      "metal_nut": {
+        "image_auroc": 61.14,
+        "pixel_auroc": 33.23,
+        "au_pro": 0.79,
+        "pap": 8.12,
+        "dsc": 20.98,
+        "seg_f1": 20.98,
+        "throughput": 14.6
+      },
+      "pill": {
+        "image_auroc": 51.66,
+        "pixel_auroc": 53.53,
+        "au_pro": 27.49,
+        "pap": 3.31,
+        "dsc": 7.33,
+        "seg_f1": 7.33,
+        "throughput": 14.6
+      },
+      "screw": {
+        "image_auroc": 52.39,
+        "pixel_auroc": 80.0,
+        "au_pro": 38.05,
+        "pap": 0.61,
+        "dsc": 1.46,
+        "seg_f1": 1.46,
+        "throughput": 14.7
+      },
+      "tile": {
+        "image_auroc": 85.25,
+        "pixel_auroc": 49.29,
+        "au_pro": 10.87,
+        "pap": 6.3,
+        "dsc": 14.36,
+        "seg_f1": 14.36,
+        "throughput": 14.4
+      },
+      "toothbrush": {
+        "image_auroc": 42.5,
+        "pixel_auroc": 41.06,
+        "au_pro": 6.27,
+        "pap": 1.17,
+        "dsc": 3.03,
+        "seg_f1": 3.03,
+        "throughput": 13.1
+      },
+      "transistor": {
+        "image_auroc": 47.88,
+        "pixel_auroc": 38.43,
+        "au_pro": 3.53,
+        "pap": 3.5,
+        "dsc": 9.15,
+        "seg_f1": 9.15,
+        "throughput": 14.1
+      },
+      "wood": {
+        "image_auroc": 50.96,
+        "pixel_auroc": 55.66,
+        "au_pro": 12.2,
+        "pap": 4.05,
+        "dsc": 9.14,
+        "seg_f1": 9.14,
+        "throughput": 14.0
+      },
+      "zipper": {
+        "image_auroc": 35.79,
+        "pixel_auroc": 52.77,
+        "au_pro": 4.07,
+        "pap": 1.97,
+        "dsc": 5.13,
+        "seg_f1": 5.13,
+        "throughput": 14.6
+      }
+    },
+    "VisA": {
+      "candle": {
+        "image_auroc": 53.74,
+        "pixel_auroc": 45.67,
+        "au_pro": 3.61,
+        "pap": 0.11,
+        "dsc": 0.28,
+        "seg_f1": 0.28,
+        "throughput": 14.8
+      },
+      "capsules": {
+        "image_auroc": 55.62,
+        "pixel_auroc": 41.32,
+        "au_pro": 2.5,
+        "pap": 0.26,
+        "dsc": 0.68,
+        "seg_f1": 0.68,
+        "throughput": 14.7
+      },
+      "cashew": {
+        "image_auroc": 66.04,
+        "pixel_auroc": 83.78,
+        "au_pro": 48.21,
+        "pap": 3.44,
+        "dsc": 7.95,
+        "seg_f1": 7.95,
+        "throughput": 14.7
+      },
+      "chewinggum": {
+        "image_auroc": 80.04,
+        "pixel_auroc": 66.46,
+        "au_pro": 11.94,
+        "pap": 0.76,
+        "dsc": 2.05,
+        "seg_f1": 2.05,
+        "throughput": 14.7
+      },
+      "fryum": {
+        "image_auroc": 49.4,
+        "pixel_auroc": 48.14,
+        "au_pro": 5.2,
+        "pap": 2.0,
+        "dsc": 4.87,
+        "seg_f1": 4.87,
+        "throughput": 14.8
+      },
+      "macaroni1": {
+        "image_auroc": 57.68,
+        "pixel_auroc": 51.16,
+        "au_pro": 6.83,
+        "pap": 0.03,
+        "dsc": 0.08,
+        "seg_f1": 0.08,
+        "throughput": 14.8
+      },
+      "macaroni2": {
+        "image_auroc": 53.5,
+        "pixel_auroc": 43.94,
+        "au_pro": 3.01,
+        "pap": 0.02,
+        "dsc": 0.06,
+        "seg_f1": 0.06,
+        "throughput": 14.8
+      },
+      "pcb1": {
+        "image_auroc": 59.15,
+        "pixel_auroc": 60.36,
+        "au_pro": 7.59,
+        "pap": 0.55,
+        "dsc": 1.32,
+        "seg_f1": 1.32,
+        "throughput": 14.7
+      },
+      "pcb2": {
+        "image_auroc": 51.71,
+        "pixel_auroc": 42.24,
+        "au_pro": 2.73,
+        "pap": 0.16,
+        "dsc": 0.42,
+        "seg_f1": 0.42,
+        "throughput": 14.7
+      },
+      "pcb3": {
+        "image_auroc": 52.48,
+        "pixel_auroc": 48.77,
+        "au_pro": 4.69,
+        "pap": 0.22,
+        "dsc": 0.56,
+        "seg_f1": 0.56,
+        "throughput": 14.7
+      },
+      "pcb4": {
+        "image_auroc": 45.01,
+        "pixel_auroc": 54.07,
+        "au_pro": 5.53,
+        "pap": 0.65,
+        "dsc": 1.62,
+        "seg_f1": 1.62,
+        "throughput": 14.7
+      },
+      "pipe_fryum": {
+        "image_auroc": 58.8,
+        "pixel_auroc": 71.56,
+        "au_pro": 35.9,
+        "pap": 1.95,
+        "dsc": 5.07,
+        "seg_f1": 5.07,
+        "throughput": 14.7
+      }
+    },
+    "BTAD": {
+      "01": {
+        "image_auroc": 75.02,
+        "pixel_auroc": 54.66,
+        "au_pro": 7.02,
+        "pap": 3.29,
+        "dsc": 7.64,
+        "seg_f1": 7.64,
+        "throughput": 14.1
+      },
+      "02": {
+        "image_auroc": 32.0,
+        "pixel_auroc": 33.83,
+        "au_pro": 9.57,
+        "pap": 3.81,
+        "dsc": 10.37,
+        "seg_f1": 10.37,
+        "throughput": 14.7
+      },
+      "03": {
+        "image_auroc": 78.45,
+        "pixel_auroc": 57.15,
+        "au_pro": 6.43,
+        "pap": 0.22,
+        "dsc": 0.55,
+        "seg_f1": 0.55,
+        "throughput": 14.5
+      }
+    }
+  },
+  "KAIST+pAP (C1)": {
+    "MVTec AD": {
+      "bottle": {
+        "image_auroc": 99.6,
+        "pixel_auroc": 97.13,
+        "au_pro": 89.92,
+        "pap": 71.39,
+        "dsc": 68.8,
+        "seg_f1": 68.8,
+        "throughput": 23.7
+      },
+      "cable": {
+        "image_auroc": 81.18,
+        "pixel_auroc": 82.97,
+        "au_pro": 64.97,
+        "pap": 27.03,
+        "dsc": 32.51,
+        "seg_f1": 32.51,
+        "throughput": 24.2
+      },
+      "capsule": {
+        "image_auroc": 83.61,
+        "pixel_auroc": 86.37,
+        "au_pro": 48.51,
+        "pap": 4.9,
+        "dsc": 8.42,
+        "seg_f1": 8.42,
+        "throughput": 24.9
+      },
+      "carpet": {
+        "image_auroc": 99.36,
+        "pixel_auroc": 99.36,
+        "au_pro": 89.85,
+        "pap": 63.57,
+        "dsc": 66.24,
+        "seg_f1": 66.24,
+        "throughput": 24.3
+      },
+      "grid": {
+        "image_auroc": 80.37,
+        "pixel_auroc": 98.15,
+        "au_pro": 92.76,
+        "pap": 26.87,
+        "dsc": 32.19,
+        "seg_f1": 32.19,
+        "throughput": 24.6
+      },
+      "hazelnut": {
+        "image_auroc": 83.25,
+        "pixel_auroc": 95.07,
+        "au_pro": 78.7,
+        "pap": 38.49,
+        "dsc": 43.3,
+        "seg_f1": 43.3,
+        "throughput": 24.2
+      },
+      "leather": {
+        "image_auroc": 99.42,
+        "pixel_auroc": 97.0,
+        "au_pro": 93.49,
+        "pap": 24.4,
+        "dsc": 34.41,
+        "seg_f1": 34.41,
+        "throughput": 24.2
+      },
+      "metal_nut": {
+        "image_auroc": 77.47,
+        "pixel_auroc": 85.96,
+        "au_pro": 65.74,
+        "pap": 42.47,
+        "dsc": 43.95,
+        "seg_f1": 43.95,
+        "throughput": 24.3
+      },
+      "pill": {
+        "image_auroc": 77.63,
+        "pixel_auroc": 87.71,
+        "au_pro": 67.67,
+        "pap": 29.42,
+        "dsc": 37.6,
+        "seg_f1": 37.6,
+        "throughput": 24.4
+      },
+      "screw": {
+        "image_auroc": 61.0,
+        "pixel_auroc": 95.44,
+        "au_pro": 80.91,
+        "pap": 5.1,
+        "dsc": 10.63,
+        "seg_f1": 10.63,
+        "throughput": 24.6
+      },
+      "tile": {
+        "image_auroc": 99.46,
+        "pixel_auroc": 96.2,
+        "au_pro": 82.68,
+        "pap": 65.92,
+        "dsc": 65.31,
+        "seg_f1": 65.31,
+        "throughput": 24.2
+      },
+      "toothbrush": {
+        "image_auroc": 89.44,
+        "pixel_auroc": 96.97,
+        "au_pro": 76.33,
+        "pap": 43.58,
+        "dsc": 46.58,
+        "seg_f1": 46.58,
+        "throughput": 22.8
+      },
+      "transistor": {
+        "image_auroc": 83.29,
+        "pixel_auroc": 79.31,
+        "au_pro": 57.09,
+        "pap": 27.97,
+        "dsc": 31.78,
+        "seg_f1": 31.78,
+        "throughput": 23.9
+      },
+      "wood": {
+        "image_auroc": 89.82,
+        "pixel_auroc": 92.7,
+        "au_pro": 89.33,
+        "pap": 51.27,
+        "dsc": 57.19,
+        "seg_f1": 57.19,
+        "throughput": 23.8
+      },
+      "zipper": {
+        "image_auroc": 99.19,
+        "pixel_auroc": 84.87,
+        "au_pro": 54.77,
+        "pap": 8.88,
+        "dsc": 13.0,
+        "seg_f1": 13.0,
+        "throughput": 24.6
+      }
+    },
+    "VisA": {
+      "candle": {
+        "image_auroc": 83.03,
+        "pixel_auroc": 88.43,
+        "au_pro": 52.84,
+        "pap": 1.91,
+        "dsc": 6.87,
+        "seg_f1": 6.87,
+        "throughput": 25.4
+      },
+      "capsules": {
+        "image_auroc": 86.07,
+        "pixel_auroc": 76.51,
+        "au_pro": 41.75,
+        "pap": 3.74,
+        "dsc": 10.91,
+        "seg_f1": 10.91,
+        "throughput": 25.0
+      },
+      "cashew": {
+        "image_auroc": 84.82,
+        "pixel_auroc": 94.95,
+        "au_pro": 80.26,
+        "pap": 31.29,
+        "dsc": 35.07,
+        "seg_f1": 35.07,
+        "throughput": 24.7
+      },
+      "chewinggum": {
+        "image_auroc": 94.7,
+        "pixel_auroc": 98.34,
+        "au_pro": 82.37,
+        "pap": 30.52,
+        "dsc": 39.75,
+        "seg_f1": 39.75,
+        "throughput": 24.7
+      },
+      "fryum": {
+        "image_auroc": 88.71,
+        "pixel_auroc": 90.62,
+        "au_pro": 66.39,
+        "pap": 18.22,
+        "dsc": 26.82,
+        "seg_f1": 26.82,
+        "throughput": 24.7
+      },
+      "macaroni1": {
+        "image_auroc": 71.98,
+        "pixel_auroc": 84.83,
+        "au_pro": 57.5,
+        "pap": 0.25,
+        "dsc": 1.75,
+        "seg_f1": 1.75,
+        "throughput": 25.1
+      },
+      "macaroni2": {
+        "image_auroc": 52.5,
+        "pixel_auroc": 73.9,
+        "au_pro": 30.34,
+        "pap": 0.46,
+        "dsc": 2.77,
+        "seg_f1": 2.77,
+        "throughput": 24.8
+      },
+      "pcb1": {
+        "image_auroc": 94.75,
+        "pixel_auroc": 82.59,
+        "au_pro": 67.43,
+        "pap": 3.71,
+        "dsc": 9.17,
+        "seg_f1": 9.17,
+        "throughput": 25.2
+      },
+      "pcb2": {
+        "image_auroc": 75.39,
+        "pixel_auroc": 91.18,
+        "au_pro": 62.16,
+        "pap": 6.38,
+        "dsc": 17.16,
+        "seg_f1": 17.16,
+        "throughput": 24.9
+      },
+      "pcb3": {
+        "image_auroc": 79.1,
+        "pixel_auroc": 86.92,
+        "au_pro": 56.73,
+        "pap": 3.76,
+        "dsc": 10.39,
+        "seg_f1": 10.39,
+        "throughput": 25.2
+      },
+      "pcb4": {
+        "image_auroc": 85.03,
+        "pixel_auroc": 90.28,
+        "au_pro": 60.94,
+        "pap": 6.86,
+        "dsc": 13.28,
+        "seg_f1": 13.28,
+        "throughput": 25.1
+      },
+      "pipe_fryum": {
+        "image_auroc": 81.24,
+        "pixel_auroc": 95.61,
+        "au_pro": 84.36,
+        "pap": 31.63,
+        "dsc": 37.59,
+        "seg_f1": 37.59,
+        "throughput": 25.0
+      }
+    },
+    "BTAD": {
+      "01": {
+        "image_auroc": 93.88,
+        "pixel_auroc": 84.5,
+        "au_pro": 45.23,
+        "pap": 40.57,
+        "dsc": 49.19,
+        "seg_f1": 49.19,
+        "throughput": 23.2
+      },
+      "02": {
+        "image_auroc": 86.17,
+        "pixel_auroc": 96.48,
+        "au_pro": 60.04,
+        "pap": 58.3,
+        "dsc": 60.8,
+        "seg_f1": 60.8,
+        "throughput": 24.9
+      },
+      "03": {
+        "image_auroc": 96.89,
+        "pixel_auroc": 93.76,
+        "au_pro": 76.19,
+        "pap": 21.55,
+        "dsc": 32.49,
+        "seg_f1": 32.49,
+        "throughput": 25.1
+      }
+    }
+  },
+  "KAIST+VIB (C2)": {
+    "MVTec AD": {
+      "cable": {
+        "image_auroc": 83.36,
+        "pixel_auroc": 77.07,
+        "au_pro": 57.07,
+        "pap": 14.56,
+        "dsc": 23.1,
+        "seg_f1": 23.1,
+        "throughput": 23.8
+      },
+      "capsule": {
+        "image_auroc": 82.25,
+        "pixel_auroc": 88.73,
+        "au_pro": 48.3,
+        "pap": 8.48,
+        "dsc": 18.05,
+        "seg_f1": 18.05,
+        "throughput": 23.5
+      },
+      "carpet": {
+        "image_auroc": 98.84,
+        "pixel_auroc": 98.16,
+        "au_pro": 84.46,
+        "pap": 48.33,
+        "dsc": 52.92,
+        "seg_f1": 52.92,
+        "throughput": 24.0
+      },
+      "grid": {
+        "image_auroc": 78.03,
+        "pixel_auroc": 58.15,
+        "au_pro": 15.73,
+        "pap": 1.61,
+        "dsc": 3.13,
+        "seg_f1": 3.13,
+        "throughput": 23.6
+      },
+      "hazelnut": {
+        "image_auroc": 81.0,
+        "pixel_auroc": 93.92,
+        "au_pro": 67.22,
+        "pap": 36.66,
+        "dsc": 41.68,
+        "seg_f1": 41.68,
+        "throughput": 23.9
+      },
+      "leather": {
+        "image_auroc": 98.3,
+        "pixel_auroc": 97.0,
+        "au_pro": 84.89,
+        "pap": 25.94,
+        "dsc": 34.06,
+        "seg_f1": 34.06,
+        "throughput": 24.2
+      },
+      "metal_nut": {
+        "image_auroc": 76.88,
+        "pixel_auroc": 62.89,
+        "au_pro": 23.33,
+        "pap": 15.31,
+        "dsc": 25.14,
+        "seg_f1": 25.14,
+        "throughput": 24.1
+      },
+      "pill": {
+        "image_auroc": 79.38,
+        "pixel_auroc": 80.23,
+        "au_pro": 53.83,
+        "pap": 18.66,
+        "dsc": 28.43,
+        "seg_f1": 28.43,
+        "throughput": 24.5
+      },
+      "screw": {
+        "image_auroc": 66.82,
+        "pixel_auroc": 81.55,
+        "au_pro": 35.19,
+        "pap": 0.93,
+        "dsc": 3.54,
+        "seg_f1": 3.54,
+        "throughput": 24.4
+      },
+      "tile": {
+        "image_auroc": 99.49,
+        "pixel_auroc": 94.28,
+        "au_pro": 75.4,
+        "pap": 59.01,
+        "dsc": 59.86,
+        "seg_f1": 59.86,
+        "throughput": 24.1
+      },
+      "toothbrush": {
+        "image_auroc": 92.22,
+        "pixel_auroc": 25.7,
+        "au_pro": 1.6,
+        "pap": 0.92,
+        "dsc": 3.01,
+        "seg_f1": 3.01,
+        "throughput": 22.2
+      },
+      "transistor": {
+        "image_auroc": 81.38,
+        "pixel_auroc": 63.42,
+        "au_pro": 31.1,
+        "pap": 9.83,
+        "dsc": 14.48,
+        "seg_f1": 14.48,
+        "throughput": 23.6
+      },
+      "wood": {
+        "image_auroc": 93.07,
+        "pixel_auroc": 89.69,
+        "au_pro": 73.83,
+        "pap": 39.44,
+        "dsc": 44.34,
+        "seg_f1": 44.34,
+        "throughput": 23.4
+      },
+      "zipper": {
+        "image_auroc": 99.5,
+        "pixel_auroc": 86.73,
+        "au_pro": 66.71,
+        "pap": 19.52,
+        "dsc": 26.83,
+        "seg_f1": 26.83,
+        "throughput": 24.4
+      },
+      "bottle": {
+        "image_auroc": 99.52,
+        "pixel_auroc": 90.72,
+        "au_pro": 73.37,
+        "pap": 48.8,
+        "dsc": 51.15,
+        "seg_f1": 51.15,
+        "throughput": 24.1
+      }
+    },
+    "VisA": {
+      "candle": {
+        "image_auroc": 91.55,
+        "pixel_auroc": 89.12,
+        "au_pro": 61.77,
+        "pap": 3.77,
+        "dsc": 12.17,
+        "seg_f1": 12.17,
+        "throughput": 24.6
+      },
+      "capsules": {
+        "image_auroc": 81.97,
+        "pixel_auroc": 68.07,
+        "au_pro": 27.11,
+        "pap": 2.72,
+        "dsc": 8.45,
+        "seg_f1": 8.45,
+        "throughput": 24.5
+      },
+      "cashew": {
+        "image_auroc": 90.16,
+        "pixel_auroc": 84.49,
+        "au_pro": 50.86,
+        "pap": 7.45,
+        "dsc": 14.21,
+        "seg_f1": 14.21,
+        "throughput": 24.6
+      },
+      "chewinggum": {
+        "image_auroc": 95.46,
+        "pixel_auroc": 97.85,
+        "au_pro": 65.47,
+        "pap": 31.28,
+        "dsc": 37.68,
+        "seg_f1": 37.68,
+        "throughput": 24.6
+      },
+      "fryum": {
+        "image_auroc": 88.52,
+        "pixel_auroc": 83.22,
+        "au_pro": 40.98,
+        "pap": 7.17,
+        "dsc": 12.55,
+        "seg_f1": 12.55,
+        "throughput": 24.6
+      },
+      "macaroni1": {
+        "image_auroc": 67.33,
+        "pixel_auroc": 37.16,
+        "au_pro": 4.71,
+        "pap": 0.04,
+        "dsc": 0.41,
+        "seg_f1": 0.41,
+        "throughput": 24.7
+      },
+      "macaroni2": {
+        "image_auroc": 58.35,
+        "pixel_auroc": 34.8,
+        "au_pro": 0.38,
+        "pap": 0.02,
+        "dsc": 0.06,
+        "seg_f1": 0.06,
+        "throughput": 24.7
+      },
+      "pcb1": {
+        "image_auroc": 93.29,
+        "pixel_auroc": 79.42,
+        "au_pro": 49.55,
+        "pap": 2.19,
+        "dsc": 6.42,
+        "seg_f1": 6.42,
+        "throughput": 24.7
+      },
+      "pcb2": {
+        "image_auroc": 72.97,
+        "pixel_auroc": 75.38,
+        "au_pro": 33.9,
+        "pap": 1.04,
+        "dsc": 4.78,
+        "seg_f1": 4.78,
+        "throughput": 24.7
+      },
+      "pcb3": {
+        "image_auroc": 64.35,
+        "pixel_auroc": 66.39,
+        "au_pro": 13.38,
+        "pap": 0.36,
+        "dsc": 0.81,
+        "seg_f1": 0.81,
+        "throughput": 24.7
+      },
+      "pcb4": {
+        "image_auroc": 86.93,
+        "pixel_auroc": 80.64,
+        "au_pro": 27.04,
+        "pap": 2.5,
+        "dsc": 6.02,
+        "seg_f1": 6.02,
+        "throughput": 25.7
+      },
+      "pipe_fryum": {
+        "image_auroc": 81.8,
+        "pixel_auroc": 80.55,
+        "au_pro": 28.45,
+        "pap": 2.85,
+        "dsc": 7.0,
+        "seg_f1": 7.0,
+        "throughput": 25.6
+      }
+    },
+    "BTAD": {
+      "01": {
+        "image_auroc": 94.17,
+        "pixel_auroc": 88.76,
+        "au_pro": 56.93,
+        "pap": 37.59,
+        "dsc": 45.66,
+        "seg_f1": 45.66,
+        "throughput": 23.2
+      },
+      "02": {
+        "image_auroc": 86.63,
+        "pixel_auroc": 80.33,
+        "au_pro": 34.53,
+        "pap": 23.47,
+        "dsc": 30.65,
+        "seg_f1": 30.65,
+        "throughput": 24.8
+      },
+      "03": {
+        "image_auroc": 97.55,
+        "pixel_auroc": 72.58,
+        "au_pro": 38.32,
+        "pap": 3.71,
+        "dsc": 9.03,
+        "seg_f1": 9.03,
+        "throughput": 24.9
+      }
+    }
+  }
+}

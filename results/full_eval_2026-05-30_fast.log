@@ -1,0 +1,85 @@
+
+=================================================================
+  Full Evaluation — 2026-05-30
+  Device : cuda  |  GPU: NVIDIA GeForce RTX 4060 Laptop GPU
+  Datasets: MVTec AD (15) + VisA (12) + BTAD (3) = 30 categories
+  Results : results/full_eval_2026-05-30_fast.json
+=================================================================
+
+
+─────────────────────────────────────────────────────────────────
+  KAIST Dual-KD  [5,000 iters  img=392  AdamW+AMSGrad lr=2e-3]
+  0/30 already done, 30 to run
+─────────────────────────────────────────────────────────────────
+
+  [KAIST Dual-KD] MVTec AD/bottle
+    AUROC=99.1  AU-PRO=54.8  pAP=22.6  SegF1=29.5  31img/s
+
+  [KAIST Dual-KD] MVTec AD/cable
+    AUROC=84.7  AU-PRO=63.4  pAP=30.0  SegF1=38.9  32img/s
+
+  [KAIST Dual-KD] MVTec AD/capsule
+    AUROC=88.7  AU-PRO=50.5  pAP=5.1  SegF1=10.5  29img/s
+
+  [KAIST Dual-KD] MVTec AD/carpet
+    AUROC=99.7  AU-PRO=86.9  pAP=37.1  SegF1=51.1  29img/s
+
+  [KAIST Dual-KD] MVTec AD/grid
+    AUROC=93.9  AU-PRO=87.2  pAP=18.7  SegF1=25.6  30img/s
+
+  [KAIST Dual-KD] MVTec AD/hazelnut
+    AUROC=81.1  AU-PRO=75.3  pAP=24.2  SegF1=29.6  31img/s
+
+  [KAIST Dual-KD] MVTec AD/leather
+    AUROC=99.9  AU-PRO=91.3  pAP=27.5  SegF1=37.1  31img/s
+
+  [KAIST Dual-KD] MVTec AD/metal_nut
+    AUROC=81.1  AU-PRO=63.0  pAP=45.0  SegF1=51.2  23img/s
+
+  [KAIST Dual-KD] MVTec AD/pill
+    AUROC=73.5  AU-PRO=26.7  pAP=7.4  SegF1=17.5  27img/s
+
+  [KAIST Dual-KD] MVTec AD/screw
+    AUROC=55.0  AU-PRO=77.8  pAP=3.8  SegF1=7.4  26img/s
+
+  [KAIST Dual-KD] MVTec AD/tile
+    AUROC=99.2  AU-PRO=78.1  pAP=41.7  SegF1=54.3  21img/s
+
+  [KAIST Dual-KD] MVTec AD/toothbrush
+    AUROC=93.1  AU-PRO=63.2  pAP=25.6  SegF1=32.3  10img/s
+
+  [KAIST Dual-KD] MVTec AD/transistor
+    AUROC=83.8  AU-PRO=56.6  pAP=29.8  SegF1=37.6  26img/s
+
+  [KAIST Dual-KD] MVTec AD/wood
+    AUROC=91.1  AU-PRO=75.6  pAP=35.6  SegF1=45.3  16img/s
+
+  [KAIST Dual-KD] MVTec AD/zipper
+    AUROC=98.5  AU-PRO=51.1  pAP=7.2  SegF1=13.0  21img/s
+
+  [KAIST Dual-KD] VisA/candle
+    AUROC=79.3  AU-PRO=59.1  pAP=2.2  SegF1=8.5  32img/s
+
+  [KAIST Dual-KD] VisA/capsules
+    AUROC=74.4  AU-PRO=35.0  pAP=2.8  SegF1=9.8  33img/s
+
+  [KAIST Dual-KD] VisA/cashew
+  ERROR VisA/cashew:
+
+  [KAIST Dual-KD] VisA/chewinggum
+  ERROR VisA/chewinggum:
+
+  [KAIST Dual-KD] VisA/fryum
+  ERROR VisA/fryum:
+
+  [KAIST Dual-KD] VisA/macaroni1
+  ERROR VisA/macaroni1:
+
+  [KAIST Dual-KD] VisA/macaroni2
+  ERROR VisA/macaroni2:
+
+  [KAIST Dual-KD] VisA/pcb1
+  ERROR VisA/pcb1:
+
+  [KAIST Dual-KD] VisA/pcb2
+  ERROR VisA/pcb2:

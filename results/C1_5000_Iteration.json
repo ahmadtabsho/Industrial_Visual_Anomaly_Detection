@@ -1,0 +1,24 @@
+{
+  "KAIST+pAP (C1)": {
+    "MVTec AD": {
+      "bottle": {
+        "image_auroc": 98.73,
+        "pixel_auroc": 70.9,
+        "au_pro": 31.12,
+        "pap": 9.46,
+        "dsc": 19.51,
+        "seg_f1": 19.51,
+        "throughput": 9.5
+      },
+      "cable": {
+        "image_auroc": 76.39,
+        "pixel_auroc": 61.15,
+        "au_pro": 20.48,
+        "pap": 4.15,
+        "dsc": 8.34,
+        "seg_f1": 8.34,
+        "throughput": 9.5
+      }
+    }
+  }
+}

@@ -1,0 +1,462 @@
+
+Device: cuda  |  N_ITER=500  |  Results: results/full_eval_2026-05-21.json
+C1 already done: 0/30  |  C2 already done: 0/30
+
+============================================================
+  KAIST+pAP (C1) — retry missing categories
+============================================================
+  SKIP MVTec AD/bottle (done)
+
+  [KAIST+pAP (C1)] MVTec AD/cable
+    AUROC=81.2  AU-PRO=65.0  pAP=27.0
+
+  [KAIST+pAP (C1)] MVTec AD/capsule
+    AUROC=83.6  AU-PRO=48.5  pAP=4.9
+
+  [KAIST+pAP (C1)] MVTec AD/carpet
+    AUROC=99.4  AU-PRO=89.8  pAP=63.6
+
+  [KAIST+pAP (C1)] MVTec AD/grid
+    AUROC=80.4  AU-PRO=92.8  pAP=26.9
+
+  [KAIST+pAP (C1)] MVTec AD/hazelnut
+    AUROC=83.2  AU-PRO=78.7  pAP=38.5
+
+  [KAIST+pAP (C1)] MVTec AD/leather
+    AUROC=99.4  AU-PRO=93.5  pAP=24.4
+
+  [KAIST+pAP (C1)] MVTec AD/metal_nut
+    AUROC=77.5  AU-PRO=65.7  pAP=42.5
+
+  [KAIST+pAP (C1)] MVTec AD/pill
+    AUROC=77.6  AU-PRO=67.7  pAP=29.4
+
+  [KAIST+pAP (C1)] MVTec AD/screw
+    AUROC=61.0  AU-PRO=80.9  pAP=5.1
+
+  [KAIST+pAP (C1)] MVTec AD/tile
+    AUROC=99.5  AU-PRO=82.7  pAP=65.9
+
+  [KAIST+pAP (C1)] MVTec AD/toothbrush
+    AUROC=89.4  AU-PRO=76.3  pAP=43.6
+
+  [KAIST+pAP (C1)] MVTec AD/transistor
+    AUROC=83.3  AU-PRO=57.1  pAP=28.0
+
+  [KAIST+pAP (C1)] MVTec AD/wood
+    AUROC=89.8  AU-PRO=89.3  pAP=51.3
+
+  [KAIST+pAP (C1)] MVTec AD/zipper
+    AUROC=99.2  AU-PRO=54.8  pAP=8.9
+
+  [KAIST+pAP (C1)] VisA/candle
+    AUROC=83.0  AU-PRO=52.8  pAP=1.9
+
+  [KAIST+pAP (C1)] VisA/capsules
+    AUROC=86.1  AU-PRO=41.8  pAP=3.7
+
+  [KAIST+pAP (C1)] VisA/cashew
+    AUROC=84.8  AU-PRO=80.3  pAP=31.3
+
+  [KAIST+pAP (C1)] VisA/chewinggum
+    AUROC=94.7  AU-PRO=82.4  pAP=30.5
+
+  [KAIST+pAP (C1)] VisA/fryum
+    AUROC=88.7  AU-PRO=66.4  pAP=18.2
+
+  [KAIST+pAP (C1)] VisA/macaroni1
+    AUROC=72.0  AU-PRO=57.5  pAP=0.3
+
+  [KAIST+pAP (C1)] VisA/macaroni2
+    AUROC=52.5  AU-PRO=30.3  pAP=0.5
+
+  [KAIST+pAP (C1)] VisA/pcb1
+    AUROC=94.7  AU-PRO=67.4  pAP=3.7
+
+  [KAIST+pAP (C1)] VisA/pcb2
+    AUROC=75.4  AU-PRO=62.2  pAP=6.4
+
+  [KAIST+pAP (C1)] VisA/pcb3
+    AUROC=79.1  AU-PRO=56.7  pAP=3.8
+
+  [KAIST+pAP (C1)] VisA/pcb4
+    AUROC=85.0  AU-PRO=60.9  pAP=6.9
+
+  [KAIST+pAP (C1)] VisA/pipe_fryum
+    AUROC=81.2  AU-PRO=84.4  pAP=31.6
+
+  [KAIST+pAP (C1)] BTAD/01
+    AUROC=93.9  AU-PRO=45.2  pAP=40.6
+
+  [KAIST+pAP (C1)] BTAD/02
+    AUROC=86.2  AU-PRO=60.0  pAP=58.3
+
+  [KAIST+pAP (C1)] BTAD/03
+    AUROC=96.9  AU-PRO=76.2  pAP=21.5
+
+  C1 done. Elapsed: 157.4 min
+
+============================================================
+  KAIST+VIB (C2) — retry missing categories
+============================================================
+
+  [KAIST+VIB (C2)] MVTec AD/bottle
+    AUROC=99.5  AU-PRO=73.4  pAP=48.8
+  SKIP MVTec AD/cable (done)
+  SKIP MVTec AD/capsule (done)
+  SKIP MVTec AD/carpet (done)
+  SKIP MVTec AD/grid (done)
+  SKIP MVTec AD/hazelnut (done)
+  SKIP MVTec AD/leather (done)
+  SKIP MVTec AD/metal_nut (done)
+  SKIP MVTec AD/pill (done)
+  SKIP MVTec AD/screw (done)
+  SKIP MVTec AD/tile (done)
+  SKIP MVTec AD/toothbrush (done)
+  SKIP MVTec AD/transistor (done)
+  SKIP MVTec AD/wood (done)
+  SKIP MVTec AD/zipper (done)
+  SKIP VisA/candle (done)
+  SKIP VisA/capsules (done)
+
+  [KAIST+VIB (C2)] VisA/cashew
+    AUROC=90.2  AU-PRO=50.9  pAP=7.4
+
+  [KAIST+VIB (C2)] VisA/chewinggum
+    AUROC=95.5  AU-PRO=65.5  pAP=31.3
+
+  [KAIST+VIB (C2)] VisA/fryum
+    AUROC=88.5  AU-PRO=41.0  pAP=7.2
+
+  [KAIST+VIB (C2)] VisA/macaroni1
+    AUROC=67.3  AU-PRO=4.7  pAP=0.0
+
+  [KAIST+VIB (C2)] VisA/macaroni2
+    AUROC=58.3  AU-PRO=0.4  pAP=0.0
+
+  [KAIST+VIB (C2)] VisA/pcb1
+    AUROC=93.3  AU-PRO=49.5  pAP=2.2
+
+  [KAIST+VIB (C2)] VisA/pcb2
+    AUROC=73.0  AU-PRO=33.9  pAP=1.0
+
+  [KAIST+VIB (C2)] VisA/pcb3
+    AUROC=64.3  AU-PRO=13.4  pAP=0.4
+
+  [KAIST+VIB (C2)] VisA/pcb4
+  ERROR VisA/pcb4: [enforce fail at inline_container.cc:603] . unexpected pos 247376704 vs 247376592
+Traceback (most recent call last):
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/serialization.py", line 850, in save
+    _save(
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/serialization.py", line 1114, in _save
+    zip_file.write_record(name, storage, num_bytes)
+RuntimeError: [enforce fail at inline_container.cc:778] . PytorchStreamWriter failed writing file data/217: file write failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/tab/Desktop/VeronaUniversity/CV_DL_Project/scripts/run_c1_c2_retry.py", line 272, in run_kaist_c2_missing
+    torch.save(model.state_dict(),
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/serialization.py", line 849, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/serialization.py", line 690, in __exit__
+    self.file_like.write_end_of_file()
+RuntimeError: [enforce fail at inline_container.cc:603] . unexpected pos 247376704 vs 247376592
+
+
+  [KAIST+VIB (C2)] VisA/pipe_fryum
+  ERROR VisA/pipe_fryum: [enforce fail at inline_container.cc:603] . unexpected pos 140992 vs 140880
+Traceback (most recent call last):
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/serialization.py", line 850, in save
+    _save(
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/serialization.py", line 1114, in _save
+    zip_file.write_record(name, storage, num_bytes)
+RuntimeError: [enforce fail at inline_container.cc:778] . PytorchStreamWriter failed writing file data/100: file write failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/tab/Desktop/VeronaUniversity/CV_DL_Project/scripts/run_c1_c2_retry.py", line 272, in run_kaist_c2_missing
+    torch.save(model.state_dict(),
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/serialization.py", line 849, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/serialization.py", line 690, in __exit__
+    self.file_like.write_end_of_file()
+RuntimeError: [enforce fail at inline_container.cc:603] . unexpected pos 140992 vs 140880
+
+
+  [KAIST+VIB (C2)] BTAD/01
+  ERROR BTAD/01: [enforce fail at inline_container.cc:603] . unexpected pos 64 vs 0
+Traceback (most recent call last):
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/serialization.py", line 850, in save
+    _save(
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/serialization.py", line 1090, in _save
+    zip_file.write_record("data.pkl", data_value, len(data_value))
+RuntimeError: [enforce fail at inline_container.cc:778] . PytorchStreamWriter failed writing file data.pkl: file write failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/tab/Desktop/VeronaUniversity/CV_DL_Project/scripts/run_c1_c2_retry.py", line 272, in run_kaist_c2_missing
+    torch.save(model.state_dict(),
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/serialization.py", line 849, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/serialization.py", line 690, in __exit__
+    self.file_like.write_end_of_file()
+RuntimeError: [enforce fail at inline_container.cc:603] . unexpected pos 64 vs 0
+
+
+  [KAIST+VIB (C2)] BTAD/02
+  ERROR BTAD/02: [Errno 28] No space left on device
+Traceback (most recent call last):
+  File "/home/tab/Desktop/VeronaUniversity/CV_DL_Project/scripts/run_c1_c2_retry.py", line 240, in run_kaist_c2_missing
+    train_iter = iter(tr_ld)
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 484, in __iter__
+    return self._get_iterator()
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 415, in _get_iterator
+    return _MultiProcessingDataLoaderIter(self)
+  File "/home/tab/miniconda3/envs/ai-clean/lib/python3.10/site-packages/torch/utils/data/dataloa
+Device: cuda  |  N_ITER=500  |  Results: results/full_eval_2026-05-21.json
+C1 already done: 0/30  |  C2 already done: 0/30
+
+============================================================
+  KAIST+pAP (C1) — retry missing categories
+============================================================
+  SKIP MVTec AD/bottle (done)
+  SKIP MVTec AD/cable (done)
+  SKIP MVTec AD/capsule (done)
+  SKIP MVTec AD/carpet (done)
+  SKIP MVTec AD/grid (done)
+  SKIP MVTec AD/hazelnut (done)
+  SKIP MVTec AD/leather (done)
+  SKIP MVTec AD/metal_nut (done)
+  SKIP MVTec AD/pill (done)
+  SKIP MVTec AD/screw (done)
+  SKIP MVTec AD/tile (done)
+  SKIP MVTec AD/toothbrush (done)
+  SKIP MVTec AD/transistor (done)
+  SKIP MVTec AD/wood (done)
+  SKIP MVTec AD/zipper (done)
+  SKIP VisA/candle (done)
+  SKIP VisA/capsules (done)
+  SKIP VisA/cashew (done)
+  SKIP VisA/chewinggum (done)
+  SKIP VisA/fryum (done)
+  SKIP VisA/macaroni1 (done)
+  SKIP VisA/macaroni2 (done)
+  SKIP VisA/pcb1 (done)
+  SKIP VisA/pcb2 (done)
+  SKIP VisA/pcb3 (done)
+  SKIP VisA/pcb4 (done)
+  SKIP VisA/pipe_fryum (done)
+  SKIP BTAD/01 (done)
+  SKIP BTAD/02 (done)
+  SKIP BTAD/03 (done)
+
+  C1 done. Elapsed: 0.0 min
+
+============================================================
+  KAIST+VIB (C2) — retry missing categories
+============================================================
+  SKIP MVTec AD/bottle (done)
+  SKIP MVTec AD/cable (done)
+  SKIP MVTec AD/capsule (done)
+  SKIP MVTec AD/carpet (done)
+  SKIP MVTec AD/grid (done)
+  SKIP MVTec AD/hazelnut (done)
+  SKIP MVTec AD/leather (done)
+  SKIP MVTec AD/metal_nut (done)
+  SKIP MVTec AD/pill (done)
+  SKIP MVTec AD/screw (done)
+  SKIP MVTec AD/tile (done)
+  SKIP MVTec AD/toothbrush (done)
+  SKIP MVTec AD/transistor (done)
+  SKIP MVTec AD/wood (done)
+  SKIP MVTec AD/zipper (done)
+  SKIP VisA/candle (done)
+  SKIP VisA/capsules (done)
+  SKIP VisA/cashew (done)
+  SKIP VisA/chewinggum (done)
+  SKIP VisA/fryum (done)
+  SKIP VisA/macaroni1 (done)
+  SKIP VisA/macaroni2 (done)
+  SKIP VisA/pcb1 (done)
+  SKIP VisA/pcb2 (done)
+  SKIP VisA/pcb3 (done)
+
+  [KAIST+VIB (C2)] VisA/pcb4
+    AUROC=86.9  AU-PRO=27.0  pAP=2.5
+
+  [KAIST+VIB (C2)] VisA/pipe_fryum
+    AUROC=81.8  AU-PRO=28.4  pAP=2.9
+
+  [KAIST+VIB (C2)] BTAD/01
+    AUROC=94.2  AU-PRO=56.9  pAP=37.6
+
+  [KAIST+VIB (C2)] BTAD/02
+    AUROC=86.6  AU-PRO=34.5  pAP=23.5
+
+  [KAIST+VIB (C2)] BTAD/03
+    AUROC=97.6  AU-PRO=38.3  pAP=3.7
+
+RETRY COMPLETE in 38.7 min
+Results saved to: results/full_eval_2026-05-21.json
+  [KAIST+pAP (C1)] MVTec AD: 15 cats | AUROC=86.9  AU-PRO=75.5  pAP=35.4
+  [KAIST+pAP (C1)] VisA: 12 cats | AUROC=81.4  AU-PRO=61.9  pAP=11.6
+  [KAIST+pAP (C1)] BTAD: 3 cats | AUROC=92.3  AU-PRO=60.5  pAP=40.1
+  [KAIST+VIB (C2)] MVTec AD: 15 cats | AUROC=87.3  AU-PRO=52.8  pAP=23.2
+  [KAIST+VIB (C2)] VisA: 12 cats | AUROC=81.1  AU-PRO=33.6  pAP=5.1
+  [KAIST+VIB (C2)] BTAD: 3 cats | AUROC=92.8  AU-PRO=43.3  pAP=21.6
+
+Device: cuda  |  N_ITER=500  |  Results: results/colab_eval.json
+C1 already done: 0/2  |  RUN_C2=False
+C1 config: img=256  iters=500  batch=2×accum4=eff8  lr=0.002  lambda_pAP=0.1
+
+============================================================
+  KAIST+pAP (C1) — retry missing categories
+============================================================
+
+  [KAIST+pAP (C1)] MVTec AD/bottle
+    AUROC=99.7  AU-PRO=86.3  pAP=63.1
+
+  [KAIST+pAP (C1)] MVTec AD/cable
+
+Device: cuda  |  N_ITER=500  |  Results: results/last_notebook_eval.json
+C1 already done: 0/15  |  RUN_C2=False
+C1 config: img=448->392  iters=500  batch=2×accum4=eff8  lr=0.002  lambda_pAP=0.1
+
+============================================================
+  KAIST+pAP (C1) — retry missing categories
+============================================================
+
+  [KAIST+pAP (C1)] MVTec AD/bottle
+    AUROC=99.0  AU-PRO=77.2  pAP=54.9
+
+  [KAIST+pAP (C1)] MVTec AD/cable
+    AUROC=82.6  AU-PRO=57.1  pAP=25.3
+
+  [KAIST+pAP (C1)] MVTec AD/capsule
+    AUROC=88.4  AU-PRO=56.5  pAP=13.5
+
+  [KAIST+pAP (C1)] MVTec AD/carpet
+    AUROC=99.0  AU-PRO=89.0  pAP=29.8
+
+  [KAIST+pAP (C1)] MVTec AD/grid
+    AUROC=98.2  AU-PRO=79.9  pAP=17.4
+
+  [KAIST+pAP (C1)] MVTec AD/hazelnut
+    AUROC=82.1  AU-PRO=67.8  pAP=15.4
+
+  [KAIST+pAP (C1)] MVTec AD/leather
+    AUROC=100.0  AU-PRO=93.1  pAP=23.6
+
+  [KAIST+pAP (C1)] MVTec AD/metal_nut
+    AUROC=85.3  AU-PRO=56.7  pAP=30.8
+
+  [KAIST+pAP (C1)] MVTec AD/pill
+    AUROC=87.3  AU-PRO=38.2  pAP=13.5
+
+  [KAIST+pAP (C1)] MVTec AD/screw
+    AUROC=51.0  AU-PRO=78.3  pAP=4.7
+
+  [KAIST+pAP (C1)] MVTec AD/tile
+    AUROC=99.7  AU-PRO=81.1  pAP=48.0
+
+  [KAIST+pAP (C1)] MVTec AD/toothbrush
+    AUROC=94.7  AU-PRO=59.8  pAP=24.4
+
+  [KAIST+pAP (C1)] MVTec AD/transistor
+    AUROC=92.0  AU-PRO=54.9  pAP=26.8
+
+  [KAIST+pAP (C1)] MVTec AD/wood
+    AUROC=96.4  AU-PRO=71.0  pAP=36.2
+
+  [KAIST+pAP (C1)] MVTec AD/zipper
+    AUROC=98.9  AU-PRO=77.6  pAP=30.6
+
+  C1 done. Elapsed: 494.1 min
+
+  KAIST+VIB (C2) skipped (RUN_C2 not set — project scope is C1 only).
+
+RETRY COMPLETE in 494.1 min
+Results saved to: results/last_notebook_eval.json
+  [KAIST+pAP (C1)] MVTec AD: 15 cats | AUROC=90.3  AU-PRO=69.2  pAP=26.3
+
+Device: cuda  |  N_ITER=5000  |  Results: results/C1_5000_Iteration.json
+C1 already done: 0/15  |  RUN_C2=False
+C1 config: img=448->392  iters=5000  batch=2×accum4=eff8  lr=0.002  lambda_pAP=0.1
+
+============================================================
+  KAIST+pAP (C1) — retry missing categories
+============================================================
+
+  [KAIST+pAP (C1)] MVTec AD/bottle
+    AUROC=98.7  AU-PRO=31.1  pAP=9.5
+
+  [KAIST+pAP (C1)] MVTec AD/cable
+    AUROC=76.4  AU-PRO=20.5  pAP=4.2
+
+  [KAIST+pAP (C1)] MVTec AD/capsule
+
+Device: cuda  |  N_ITER=500  |  Results: results/01_06_results.json
+C1 already done: 0/15  |  RUN_C2=False
+C1 config: img=448->392  iters=500  batch=2×accum4=eff8  lr=0.002  lambda_pAP=0.1
+
+============================================================
+  KAIST+pAP (C1) — retry missing categories
+============================================================
+
+  [KAIST+pAP (C1)] VisA/candle
+    AUROC=90.1  AU-PRO=68.3  pAP=4.4
+
+  [KAIST+pAP (C1)] VisA/capsules
+    AUROC=81.7  AU-PRO=68.2  pAP=15.5
+
+  [KAIST+pAP (C1)] VisA/cashew
+    AUROC=89.8  AU-PRO=86.0  pAP=21.5
+
+  [KAIST+pAP (C1)] VisA/chewinggum
+    AUROC=97.4  AU-PRO=79.4  pAP=40.8
+
+  [KAIST+pAP (C1)] VisA/fryum
+    AUROC=89.7  AU-PRO=63.4  pAP=25.0
+
+  [KAIST+pAP (C1)] VisA/macaroni1
+    AUROC=70.1  AU-PRO=75.2  pAP=0.4
+
+  [KAIST+pAP (C1)] VisA/macaroni2
+    AUROC=54.5  AU-PRO=64.4  pAP=0.2
+
+  [KAIST+pAP (C1)] VisA/pcb1
+    AUROC=90.9  AU-PRO=65.9  pAP=3.6
+
+  [KAIST+pAP (C1)] VisA/pcb2
+    AUROC=75.7  AU-PRO=66.7  pAP=5.1
+
+  [KAIST+pAP (C1)] VisA/pcb3
+    AUROC=78.3  AU-PRO=67.0  pAP=4.9
+
+  [KAIST+pAP (C1)] VisA/pcb4
+    AUROC=89.7  AU-PRO=60.6  pAP=8.1
+
+  [KAIST+pAP (C1)] VisA/pipe_fryum
+    AUROC=80.0  AU-PRO=91.8  pAP=26.8
+
+  [KAIST+pAP (C1)] BTAD/01
+    AUROC=93.5  AU-PRO=18.2  pAP=11.7
+
+  [KAIST+pAP (C1)] BTAD/02
+    AUROC=85.1  AU-PRO=53.6  pAP=50.1
+
+  [KAIST+pAP (C1)] BTAD/03
+    AUROC=97.0  AU-PRO=72.2  pAP=34.8
+
+  C1 done. Elapsed: 548.3 min
+
+  KAIST+VIB (C2) skipped (RUN_C2 not set — project scope is C1 only).
+
+RETRY COMPLETE in 548.3 min
+Results saved to: results/01_06_results.json
+  [KAIST+pAP (C1)] MVTec AD: 15 cats | AUROC=90.3  AU-PRO=69.2  pAP=26.3
+  [KAIST+pAP (C1)] VisA: 12 cats | AUROC=82.3  AU-PRO=71.4  pAP=13.0
+  [KAIST+pAP (C1)] BTAD: 3 cats | AUROC=91.9  AU-PRO=48.0  pAP=32.2
