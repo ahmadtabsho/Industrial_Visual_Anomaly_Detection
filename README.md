@@ -24,5 +24,3 @@ outputs/              all figures used in the report
 - `results/published_reference.json` — published GCAFlow/UniAS figures (cited, not measured)
 - `results/SUMMARY_means_2026-05-21.txt` — per-method means of the earlier full run
 
-Datasets (MVTec AD, VisA, BTAD) and model checkpoints are not included; place
-datasets under `datasets/` as described in the loaders in `src/data/`.
