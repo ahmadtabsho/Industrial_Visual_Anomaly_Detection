@@ -3,7 +3,7 @@
 # Industrial Visual Anomaly Detection
 ### Comparing Detection Paradigms Under One Protocol, a Differentiable pAP Loss, and a Medical→Industrial Few-Shot Transfer Study
 
-**Ahmad Tabsho** (VR548991)
+**Ahmad Tabsho**
 University of Verona · Dept. Engineering for Innovation Medicine · Computer Vision & Deep Learning · AY 2025–2026
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
