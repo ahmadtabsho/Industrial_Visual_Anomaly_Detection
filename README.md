@@ -410,6 +410,3 @@ BTAD (ISIE 2021).
 Released under the [MIT License](LICENSE). Third-party code under `third_party/` retains its
 original license. Dataset licenses belong to their respective owners.
 
-<div align="center">
-<sub>University of Verona · Dept. Engineering for Innovation Medicine · AY 2025–2026</sub>
-</div>
