@@ -98,11 +98,8 @@ One representative method per paradigm, plus the two lab methods for the transfe
 | **GCAFlow** <br>(Sensors 2025) | Normalizing flows | WideResNet-50 | one-class | Anomaly = a feature the density model finds *improbable* (H-Flow + Global Channel Attention). |
 | **UniAS** <br>(arXiv:2501.12295) | Transformer–CNN hybrid | EfficientNet | one-for-all | Anomaly = what a normal-trained reconstructor *cannot rebuild* at any scale (MGG-CNN, product fusion). |
 | **PA-CLIP** <br>(arXiv:2503.01292) | Vision-language | CLIP | **zero-shot** | Anomaly = closer to a *pseudo-anomaly* memory bank than to the *normal* bank (PAD differential score). |
-| **MadCLIP** ⭐ <br>(arXiv:2506.23810) | VLM, medical | CLIP (dual-branch adapters) | **4-shot** | Anomaly = a patch matching the learned *abnormal* branch better than the *normal* one (SigLIP loss). |
-| **MADPOT** ⭐ <br>(arXiv:2507.06733) | VLM, medical | CLIP + POT | **4-shot** | Anomaly = patches the *normal* prompt set cannot explain (Partial Optimal Transport alignment). |
-
-⭐ = University of Verona lab methods (Shiri, Beyan, Murino), evaluated on industrial data here for the first time.
-A **PatchCore** (WRN-50 coreset) baseline was implemented in Phase 0 as a sanity check (~99% image AUROC on MVTec AD).
+| **MadCLIP** <br>(arXiv:2506.23810) | VLM, medical | CLIP (dual-branch adapters) | **4-shot** | Anomaly = a patch matching the learned *abnormal* branch better than the *normal* one (SigLIP loss). |
+| **MADPOT** <br>(arXiv:2507.06733) | VLM, medical | CLIP + POT | **4-shot** | Anomaly = patches the *normal* prompt set cannot explain (Partial Optimal Transport alignment). |
 
 ### Contribution 1 — Differentiable pAP proxy loss
 
@@ -360,30 +357,6 @@ cross-paradigm comparison, and the contributions.
 
 > **Datasets and model checkpoints are not committed.** Download the public benchmarks and
 > place them under `datasets/` following the paths in `src/data/`.
-
----
-
-## ⚠️ Caveats & honesty notes
-
-This project deliberately reports what it actually measured and marks the rest.
-
-- **Compute budget.** All measured runs use a single **RTX 4060 Laptop (8 GB)**. KAIST Dual-KD
-  follows the paper pipeline but trains for **500 iterations/category — 1/10 of the paper's
-  5,000**. Our MVTec image-AUROC mean (89.58) is below the published 99.7 for this reason, not
-  because of a method flaw — we already reach paper-level AUROC on 6/15 categories (leather 100.0,
-  tile 99.75, carpet 98.9, bottle 98.8, zipper 98.7, grid 98.5).
-- **GCAFlow & UniAS are cited, not measured.** Both were implemented and trained, but (i) the
-  reduced budget hurt flow-based density estimation, and (ii) a checkpoint-saving bug dropped
-  BatchNorm running statistics, so reloaded models degrade. Publishing numbers far below the
-  methods' real capability would mislead — we cite the papers and say so.
-- **The C1 comparison is fully fair.** Baseline and C1 share code, budget, harness, and run — the
-  one comparison the budget caveat does not touch.
-- **AU-PRO harness.** The final harness sweeps *quantile* thresholds (scale-invariant); an earlier
-  linear-threshold version under-reported AU-PRO for skewed maps by ≤ 3.5 pts and changes no
-  conclusion. Zero-/few-shot rows all use the corrected version.
-- **No test-set hyperparameter tuning.** All hyperparameters were fixed before evaluation.
-
----
 
 ## 📚 Reference corpus
 
